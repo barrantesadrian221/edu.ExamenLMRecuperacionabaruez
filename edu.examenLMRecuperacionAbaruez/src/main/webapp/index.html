@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Junio C.S.I</title>
+</head>
+<body>
+<h1>GESTION DE EXAMENES</h1>
+<br>
+<label for="asignaturaExamen">ASIGNATURA</label>
+<input type="text" id="asignaturaExamen" placeholder="Lengua">
+<label for="comentarioExamen">COMENTARIO</label>
+<textarea id="comentarioExamen"></textarea>
+<label for="duracionExamen">DURACION(minutos)</label>
+<input type="number" id="duracionExamen" placeholder="25">
+<label for="fechaExamen">FECHA</label>
+<input type="date" id="fechaExamen">
+<br>
+<br>
+
+<input type="button" class="add-button" value="ENVIAR">
+<br>
+<hr>
+<br>
+<br>
+<br>
+
+
+
+
+<h4>Filtrados</h4>
+<input type="button" class="add-button1" value="TODOS">
+<input type="button" class="add-button2" value="+PROXIMAS">
+<input type="button" class="add-button3" value="MÁS RECIENTES">
+<table>
+<thead>
+<tr>
+<th>ASIGNATURA
+<th>COMENTARIO
+<th>DURACION
+<th>FECHA
+<th>PRESENTADOS
+<th>SUSPENDIDOS
+<th>ACCIONES
+</tr>
+</thead>
+<tbody id="cuerpo-tabla">
+
+
+
+
+</tbody>
+</table>
+<script src="script.js"></script>
+</body>
+</html>
